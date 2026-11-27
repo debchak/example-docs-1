@@ -597,4 +597,4 @@ The repository should be suitable for:
 - Agile Release Trains
 - Banking Transformation Programs
 
-Align all content to a Banking Cards domain using TOGAF, SAFe, Data Governance, and Modern Data Architecture best practices.<img width="178" height="2268" alt="image" src="https://github.com/user-attachments/assets/3d49642c-8973-4047-b94f-cb519ad85af5" />
+Align all content to a Banking Cards domain using TOGAF, SAFe, Data Governance, and Modern Data Architecture best practices.
